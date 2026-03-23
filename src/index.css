@@ -1,0 +1,64 @@
+:root {
+  --bg: #edf2f7;
+  --bg-soft: #dbe4ee;
+  --heading: #0f172a;
+  --text: #243447;
+  --muted: #5f7187;
+  --line: #c8d3df;
+  --font-body: 'Aptos', 'Segoe UI', sans-serif;
+  --font-heading: 'Bahnschrift', 'Aptos', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(13, 148, 136, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(37, 99, 235, 0.09), transparent 24%),
+    linear-gradient(180deg, #eef3f8 0%, #e7edf4 100%);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
